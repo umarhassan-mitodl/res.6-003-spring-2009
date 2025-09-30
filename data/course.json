@@ -1,0 +1,60 @@
+{
+  "term": "Spring",
+  "year": "2009",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [
+    [
+      "Engineering",
+      "Electrical Engineering"
+    ],
+    [
+      "Engineering",
+      "Mechanical Engineering"
+    ],
+    [
+      "Science",
+      "Physics",
+      "Classical Mechanics"
+    ],
+    [
+      "Science",
+      "Physics",
+      "Electromagnetism"
+    ]
+  ],
+  "legacy_uid": "524eb149-695d-2b74-3f29-8e7b603465a6",
+  "instructors": {
+    "content": [
+      "02f06cbf-8e91-f6bd-e3a6-5852b886276c",
+      "281bb786-462c-d33d-fa7a-1142ca92c151"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "5cd6eafe-ecc6-a836-23c7-e4b03ec2ff1a",
+    "website": "res-6-003-electromechanical-dynamics-spring-2009"
+  },
+  "course_title": "Electromechanical Dynamics",
+  "hide_download": true,
+  "course_description": "First published in 1968 by John Wiley and Sons, Inc., _Electromechanical Dynamics_ discusses the interaction of electromagnetic fields with media in motion. The subject combines classical mechanics and electromagnetic theory and provides opportunities to develop physical intuition. The book uses examples that emphasize the connections between physical reality and analytical models. Types of electromechanical interactions covered include rotating machinery, plasma dynamics, the electromechanics of biological systems, and magnetoelasticity.\n\nAn accompanying [solutions manual](/courses/res-6-003-electromechanical-dynamics-spring-2009/pages/solutions-manual) for the problems in the text is provided.\n",
+  "department_numbers": [
+    "6"
+  ],
+  "extra_course_numbers": "",
+  "primary_course_number": "RES.6-003",
+  "course_image_thumbnail": {
+    "content": "90bc8365-ae47-9c1a-d423-453256da86c9",
+    "website": "res-6-003-electromechanical-dynamics-spring-2009"
+  },
+  "hide_download_original": false,
+  "learning_resource_types": [
+    "Open Textbooks",
+    "Problem Sets with Solutions"
+  ],
+  "site_uid": "20dcbf90-890d-4f64-a053-acc75c610a7f",
+  "site_short_id": "res.6-003-spring-2009",
+  "site_url_path": "courses/res-6-003-electromechanical-dynamics-spring-2009",
+  "title": "Course Metadata"
+}
